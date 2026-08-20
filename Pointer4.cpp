@@ -16,6 +16,10 @@ int main(){
     cout<<"The Address of Ptr4 : "<<Ptr4<<endl;
 
     cout<<"*Ptr4 : "<<*Ptr4<<endl;
+    cout<<"**Ptr4 : "<<**Ptr4<<endl;
+    cout<<"***Ptr4 : "<<***Ptr4<<endl;
+    cout<<"****Ptr4 : "<<****Ptr4<<endl;
+    
     return 0;
 
 }
