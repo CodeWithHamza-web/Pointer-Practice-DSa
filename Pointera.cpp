@@ -52,6 +52,8 @@ void ArrayofPointer(){
 
 }
 
+
+
 int main(){
 
     ArrayElementprintwithoutDecay();
